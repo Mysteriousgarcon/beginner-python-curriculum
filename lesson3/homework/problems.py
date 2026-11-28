@@ -2,7 +2,8 @@
 # Ask user for two test scores.
 # If BOTH scores are at least 50, print "You passed both!"
 # Otherwise, print "You failed at least one."
-
+a = input ("What is your first test score?")
+a = int
 
 
 # Problem 2
