@@ -3,7 +3,7 @@
 # If BOTH scores are at least 50, print "You passed both!"
 # Otherwise, print "You failed at least one."
 a = input ("What is your first test score?")
-a = int
+a_num = int(a)
 
 
 # Problem 2
